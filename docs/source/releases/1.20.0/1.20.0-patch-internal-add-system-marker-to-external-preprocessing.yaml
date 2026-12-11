@@ -1,0 +1,16 @@
+testing:
+- title: Add system and integration markers to external preprocessing
+  description: |
+    To avoid running with unit tests (which are identified by the lack of 'integration'
+    or 'system' markers), ensure clavrx external preprocessing is marked with 'system'.
+    Include 'integration' marker as well for good measure.
+  files:
+    modified:
+    - 'tests/integration/test_geoips_clavrx.py'
+    deleted:
+    - ''
+    moved:
+    - ''
+  date:
+    start: 2026-11-24
+    finish: 2026-11-24

@@ -94,6 +94,7 @@ def setup_environment():
     os.environ["pkgname"] = "geoips_clavrx"
 
 
+@pytest.mark.system
 @pytest.mark.external_preprocessing
 @pytest.mark.parametrize("script", preprocess_integ_test_calls)
 def test_integ_preprocess_test_script(base_setup: None, script: str):  # noqa: F811
